@@ -8,7 +8,7 @@ work_mode: remote
 location: India
 timezone: UTC+5:30
 areas: Python, Crawlers, Automation, Android
-links: https://github.com/ShashankS1011
+links: https://www.linkedin.com/in/shashanks1011
 ---
 
 ## What I can do for you
