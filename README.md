@@ -11,7 +11,9 @@ Everyone listed here has had at least one pull request merged in a public [carti
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/techkayacodes.png?size=96" width="40" height="40" alt="techkayacodes"> | [Kemal Codes](people/techkayacodes.md) · [@techkayacodes](https://github.com/techkayacodes)<br>New York, NY, USA, UTC-5 | Full-stack, DevOps/SRE &amp; Cloud/K8s engineer shipping Python, TypeScript &amp; observability tools | **Available now**<br>full-time, part-time, contract, consulting · remote, hybrid | DevOps, OpenTelemetry, Prometheus, Kubernetes, Docker, Python, TypeScript, CI/CD | [2](https://github.com/search?q=org%3Acartiq-ai+is%3Apublic+is%3Apr+is%3Amerged+author%3Atechkayacodes&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
