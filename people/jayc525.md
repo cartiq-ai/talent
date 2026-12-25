@@ -3,7 +3,7 @@ github: jayc525
 name: Jai Chakkarwar
 headline: Backend Developer | Node.js, TypeScript and Generative AI
 availability: open-to-offers
-open_to: internships, full-time
+open_to: full-time
 work_mode: remote, hybrid, on-site
 location: Bhopal, India
 timezone: UTC+05:30
@@ -14,9 +14,11 @@ links: https://jai-chakkarwar.vercel.app/, https://www.linkedin.com/in/jai-chakk
 ## What I can do for you
 
 I build backend services and APIs using Node.js and TypeScript.
-I enjoy working on problems involving asynchronous processing,
-service communication, and handling failures in distributed systems.
-I'm also interested in integrating generative AI into practical applications.
+I enjoy working on asynchronous processing, distributed systems,
+and integrating generative AI into practical applications.
+
+I'm currently open to internship and full-time opportunities
+in backend engineering, full-stack development, and generative AI.
 
 ## Proof of work
 
