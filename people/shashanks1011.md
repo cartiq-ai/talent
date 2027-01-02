@@ -8,7 +8,6 @@ work_mode: remote
 location: India
 timezone: UTC+5:30
 areas: Python, Crawlers, Automation, Android
-links: https://www.linkedin.com/in/shashanks1011
 ---
 
 ## What I can do for you
@@ -25,4 +24,4 @@ Senior software engineer with extensive experience in automated web scraping, co
 
 ## How to reach me
 
-Through the links above.
+Through my [GitHub profile](https://github.com/ShashankS1011).
